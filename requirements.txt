@@ -1,0 +1,7 @@
+hidapi>=0.14.0
+vgamepad>=0.1.0
+psutil>=5.9.0
+pystray>=0.19.5
+Pillow>=10.0.0
+# Para Fase 3 (empacotamento):
+# pyinstaller>=6.0.0

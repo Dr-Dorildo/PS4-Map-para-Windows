@@ -1,0 +1,28 @@
+{
+  "max_controllers": 4,
+  "default_mode": "ds4",
+  "default_led": "#0088FF",
+  "touchpad_mode": "passthrough",
+  "deadzone": {
+    "left_stick": 0.08,
+    "right_stick": 0.08,
+    "trigger": 0.02
+  },
+  "slot_settings": {},
+  "auto_profiles": {
+    "enabled": true,
+    "rules": {
+      "GoW.exe": "ds4",
+      "GoWR.exe": "ds4",
+      "Spider-Man.exe": "ds4",
+      "tlou-i.exe": "ds4",
+      "HorizonForbiddenWest.exe": "ds4",
+      "eldenring.exe": "xbox360",
+      "Cyberpunk2077.exe": "xbox360",
+      "GTA5.exe": "xbox360",
+      "ForzaHorizon5.exe": "xbox360"
+    }
+  },
+  "button_remap": {},
+  "input_source": "hid"
+}
